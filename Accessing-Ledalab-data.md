@@ -1,0 +1,1 @@
+All results can be analyzed in the global variable `leda2` (accessible by using `global leda2`).
