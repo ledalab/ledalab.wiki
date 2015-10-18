@@ -1,5 +1,3 @@
-# Aims
-
 The aim of Ledalab is to provide a decomposition of skin conductance (SC) data into its tonic and phasic components. The decomposition results in the extraction of unsuperposed response components and thus allows for an unbisaed quantification of SCR characteristics (e.g., SCR amplitude).
 Both methods assume that there is a certain intraindividual stability of the general shape of the SCR. A physiologial model of two-compartment sweat diffusion suggests that the Bateman function (bi-exponetial function) may be adequate for describing this general response shape. The shape parameters of this response are estimated inter-individually.
 The current version of Ledalab (V3.x) features two EDA analysis strategies:
