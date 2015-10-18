@@ -1,0 +1,5 @@
+To analyze the data select _Analysis – Continuous Decomposition Analysis_ or _Analysis – Discrete Decomposition Analysis_. It is recommended to optimize the analysis by clicking the Optimize button. You are also given the opportunity to manually optimize the analysis by altering the parameters in the decomposition window and clicking analyze again. But standard settings usually are ok. Click on Apply to accept the analysis and have the decomposition plotted.
+
+_Continuous Decomposition Analysis_ decomposes SC data into continuous tonic and phasic activity. This method is based on Standard Deconvolution, is comparatively fast and quite robust (artifacts).
+
+_Discrete Decomposition Analysis_ decomposes the SC data into a tonic component and discrete phasic components. The latter are further segregated into diffusion components and optional overshoot (or PO) components.
