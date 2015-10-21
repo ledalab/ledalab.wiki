@@ -5,8 +5,7 @@ If you decide to use Ledalab in your research, please cite the relevant [referen
 
 
 - [Aims](Aims)
-- [Restrictions and recommendations](Requirements-and-installation)
-- [Installation](Requirements-and-installation)
+- [Requirements and Installation](Requirements-and-installation)
 - [Opening/Importing/Saving data](Data-Import)
 - [Decomposition Analysis](Decomposition-Analysis)
 - [Results](Results)
